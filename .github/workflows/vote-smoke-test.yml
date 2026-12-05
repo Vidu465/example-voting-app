@@ -16,6 +16,13 @@ jobs:
       - name: Checkout pull request code
         uses: actions/checkout@v4
 
+      - name: Record tool versions
+        run: |
+          echo "Tested commit: $(git rev-parse HEAD)"
+          echo "Runner: $RUNNER_OS"
+          git --version
+          docker --version
+
       - name: Build Vote Docker image
         run: |
           docker build \
