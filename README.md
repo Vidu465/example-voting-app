@@ -77,7 +77,7 @@ Since the application may take a few seconds to start, the workflow retries an H
 ### Commits and tools
 
 - Baseline commit: `63e9150ca17af4ed05880d4245e486481f73fcb4`
-- Workflow implementation commit: `e9f7c8bb8643b59c91b158461228a56a454ddab5`
+- Final commit: `106c6d92376230a1dfad6fcb1c9e56bf3c0720dd`
 - Commit tested by GitHub Actions: `e2171d9e95e9a47e2380c3f1383efd0a96ac3ff8`
 - Runner: `ubuntu-24.04`
 - Git: `2.56.1`
